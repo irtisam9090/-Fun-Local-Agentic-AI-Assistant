@@ -1,0 +1,92 @@
+[
+  {
+    "time": "2026-12-08T16:19:24",
+    "topic": "YOLOv8 helmet detection",
+    "platform": "LinkedIn",
+    "tone": "Professional",
+    "output_type": "Post + Reel Script",
+    "angle": "Outline a recruitment challenge: “We’re seeking a Computer Vision Engineer to lead the development of a robust helmet detection system using YOLOv8 – share your portfolio and why you're the ideal candidate!”",
+    "saved_file": "outputs/generated_posts/yolov8_helmet_detection_linkedin_post.md"
+  },
+  {
+    "time": "2026-12-08T16:25:34",
+    "topic": "AI internship experience",
+    "platform": "LinkedIn",
+    "tone": "Motivational",
+    "output_type": "Post only",
+    "angle": "“My AI internship taught me the *real* reason why ‘hallucinations’ are a huge problem in large language models (it’s not just the data).”",
+    "saved_file": "outputs/generated_posts/ai_internship_experience_linkedin_post.md"
+  },
+  {
+    "time": "2026-12-08T16:28:57",
+    "topic": "Python learning journey",
+    "platform": "Instagram",
+    "tone": "Funny",
+    "output_type": "Reel Script only",
+    "angle": "“Level 1 Python: 'I know what a loop is.' Level 2 Python: 'I can build a chatbot that insults you.' 🤖 #PythonProgression #CodingGoals”",
+    "saved_file": "outputs/generated_posts/python_learning_journey_instagram_post.md"
+  },
+  {
+    "time": "2026-12-08T16:32:59",
+    "topic": "Machine learning project",
+    "platform": "X/Twitter",
+    "tone": "Short and catchy",
+    "output_type": "Post only",
+    "angle": "Deployed a real-time object detection system for drone footage analysis - showcasing edge computing challenges.",
+    "saved_file": "outputs/generated_posts/machine_learning_project_x_twitter_post.md"
+  },
+  {
+    "time": "2026-12-08T16:38:51",
+    "topic": "Data annotation struggles",
+    "platform": "LinkedIn",
+    "tone": "Humorous",
+    "output_type": "Post only",
+    "angle": "“Recruiters: Please, for the love of all that is computationally efficient, start asking candidates about their ‘data sanity’ levels.”",
+    "saved_file": "outputs/generated_posts/data_annotation_struggles_linkedin_post.md"
+  },
+  {
+    "time": "2026-12-08T16:42:07",
+    "topic": "Model failed in production",
+    "platform": "Instagram",
+    "tone": "Meme style",
+    "output_type": "Reel Script only",
+    "angle": "Drake meme format: Drake disapproving of “Using a hyper-realistic model trained on static images” and approving of “A slightly less perfect model trained on real-time data.”",
+    "saved_file": "outputs/generated_posts/model_failed_in_production_instagram_post.md"
+  },
+  {
+    "time": "2026-12-08T16:48:54",
+    "topic": "Final year project",
+    "platform": "LinkedIn",
+    "tone": "Professional",
+    "output_type": "Post + Reel Script",
+    "angle": "Detailing the development of a real-time facial expression recognition system utilizing transfer learning, highlighting dataset challenges and model accuracy gains.",
+    "saved_file": "outputs/generated_posts/final_year_project_linkedin_post.md"
+  },
+  {
+    "time": "2026-12-08T16:52:00",
+    "topic": "Computer vision project",
+    "platform": "YouTube Shorts",
+    "tone": "Exciting",
+    "output_type": "Reel Script only",
+    "angle": "🚨 Recruiters, this is HUGE: We trained a model to identify potential safety hazards in construction site images, demonstrating practical industry use.",
+    "saved_file": "outputs/generated_posts/computer_vision_project_youtube_shorts_post.md"
+  },
+  {
+    "time": "2026-12-08T16:56:19",
+    "topic": "Debugging FastAPI",
+    "platform": "X/Twitter",
+    "tone": "Funny",
+    "output_type": "Post only",
+    "angle": "“Just caught my FastAPI app trying to add a string to a number. My brain hurts. 🤯 #FastAPI #Debugging”",
+    "saved_file": "outputs/generated_posts/debugging_fastapi_x_twitter_post.md"
+  },
+  {
+    "time": "2026-12-08T17:01:57",
+    "topic": "Open-source contribution",
+    "platform": "LinkedIn",
+    "tone": "Inspirational",
+    "output_type": "Post only",
+    "angle": "Showcase a student who successfully debugged a critical vulnerability in a popular Python library, highlighting the immediate impact of their work.",
+    "saved_file": "outputs/generated_posts/open_source_contribution_linkedin_post.md"
+  }
+]

@@ -1,0 +1,35 @@
+{
+  "topic": "Debugging FastAPI",
+  "platform": "X/Twitter",
+  "tone": "Funny",
+  "output_type": "Post only",
+  "plan": "1. Start with a relatable frustration: \"FastAPI debugging is a dark art, amirite?\"\n2. Use a GIF of a confused robot or a frustrated programmer.\n3. Briefly explain a common debugging hurdle (e.g., \"Stuck on a 500 error?\").\n4. Offer a ridiculously simple, slightly sarcastic solution (e.g., \"Check your imports... seriously.\").\n5. Include a relevant hashtag: #FastAPI #Debugging #Python #DeveloperHumor\n6. Ask a question to boost engagement: \"What's your *favorite* debugging trick?\"\n7. Add a poll: \"Hotfix or Rubber Duck Debugging?\"\n8. End with a meme-worthy emoji: 🤣",
+  "content_ideas": [
+    "\"My FastAPI app threw a 500 error & all I got was a traceback... time for a 'rubber duck debugging' session with my Roomba.\"",
+    "\"Spent 3 hours debugging a FastAPI request timeout. Turns out, my server was just REALLY slow (and needed a restart).\"",
+    "\"FastAPI debugging level: 'I stare at the console until the error magically fixes itself.' (Don't do this, actually.)\"",
+    "“Just caught my FastAPI app trying to add a string to a number. My brain hurts. 🤯 #FastAPI #Debugging”",
+    "“Debugging FastAPI is like being a detective – you just gotta follow the breadcrumbs of HTTP status codes until you find the culprit.”"
+  ],
+  "content_idea": "“Just caught my FastAPI app trying to add a string to a number. My brain hurts. 🤯 #FastAPI #Debugging”",
+  "hook": "Just caught my FastAPI app trying to add a string to a number. My brain hurts. 🤯 #FastAPI #Debugging",
+  "caption": "FastAPI threw a string at a number and my brain did a loop-de-loop 🤯. Debugging is wild. 😵‍💫 #FastAPI #Debugging #Python",
+  "hashtags": [
+    "#FastAPI",
+    "#Debugging",
+    "#Python"
+  ],
+  "reel_script": "",
+  "title": "FastAPI Debugging: Stop the Error Tears!",
+  "thumbnail_text": "FIX. IT. NOW.",
+  "review": "Okay, here’s my review of the content, formatted as requested:\n\n1.  **Is the hook strong?** Yes. The initial statement “Just caught my FastAPI app trying to add a string to a number. My brain hurts. 🤯” is relatable and immediately grabs attention due to the common frustration of debugging.\n\n2.  **Is the content clear?** Yes. The caption clearly explains the situation – a type error in a FastAPI app – and adds a bit of personal reflection.\n\n3.  **Is the post too long for X/Twitter?** Yes. While concise, it’s a little lengthy for optimal X/Twitter engagement. The added sentence about type hints stretches it out.\n\n4.  **Is the tone suitable (Funny)?** Partially. The “My brain hurts” emoji and the slightly self-deprecating tone lean into humor, but it’s more of a relatable frustration than outright comedy.\n\n5.  **Are the hashtags relevant?** Yes. #FastAPI and #Debugging are highly relevant and popular within the Python and web development communities. #Python is also relevant.\n\n6.  **Is it X/Twitter-ready?** No. Primarily due to the length, it needs trimming to fit the platform’s character limits and attention span.\n\nSCORE: 6/10\n\nIMPROVE:\n*   **Shorten the caption:** Remove the sentence about type hints. Focus on the core debugging experience.\n*   **Reduce Hashtags:** Limit to the most essential hashtags – #FastAPI and #Debugging.\n*   **Consider an Image/GIF:** Adding a relevant visual (e.g., a confused emoji, a screenshot of the error) would significantly boost engagement on X/Twitter.",
+  "tools_used": [
+    "Trend Idea Generator",
+    "Hook Writer",
+    "Caption Writer",
+    "Hashtag Generator",
+    "Title & Thumbnail Generator",
+    "Content Reviewer",
+    "Caption Improver"
+  ]
+}

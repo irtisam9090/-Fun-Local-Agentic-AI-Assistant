@@ -1,0 +1,28 @@
+{
+  "topic": "Computer vision project",
+  "platform": "YouTube Shorts",
+  "tone": "Exciting",
+  "output_type": "Reel Script only",
+  "plan": "1. Brainstorm 3-5 visually striking computer vision concepts for Shorts.\n2. Script a 60-second reel with fast cuts, trending audio, and clear explanation.\n3. Film the reel using high-quality visuals and dynamic camera movements.\n4. Add text overlays and engaging graphics to highlight key features.\n5. Incorporate a strong call to action – “Learn More!” with link in bio.\n6. Optimize title, description, and tags for YouTube Shorts search.\n7. Add trending hashtags related to AI, computer vision, and tech.\n8. Schedule for peak engagement times and monitor initial performance.",
+  "content_ideas": [
+    "🤯 Watch a neural network *literally* identify a cat in a blurry photo in under 3 seconds – showcasing real-time performance.",
+    "🔨 We built a computer vision system that automatically detects and repairs misaligned furniture in photos (a fun, unexpected application!).",
+    "🔥 Decode the magic: A step-by-step breakdown of using YOLOv8 to detect different types of vehicles in street footage.",
+    "🎨 Transforming black and white images into vibrant masterpieces using computer vision – a surprisingly artistic AI demo.",
+    "🚨 Recruiters, this is HUGE: We trained a model to identify potential safety hazards in construction site images, demonstrating practical industry use."
+  ],
+  "content_idea": "🚨 Recruiters, this is HUGE: We trained a model to identify potential safety hazards in construction site images, demonstrating practical industry use.",
+  "hook": "🚨 Construction sites just got smarter – our AI spots hazards before they happen!",
+  "caption": "",
+  "hashtags": [],
+  "reel_script": "Scene 1 (0-5s): Visual: Rapid montage of chaotic construction site images – falling debris, workers near unsafe areas, blurred movement | Voiceover: “STOP! Recruiters, are you tired of sifting through endless construction photos?”\n\nScene 2 (5-15s): Visual: Screen recording of a computer analyzing a photo and highlighting a potential hazard (e.g., a loose beam) with a bright red box. Close-up on the model interface. | Voiceover: “We trained a cutting-edge computer vision model to instantly identify potential safety hazards in construction site images. It’s real-time, accurate, and dramatically reduces risk!”\n\nScene 3 (15-25s): Visual: Graphic showing a percentage reduction in reported safety incidents after implementing the model – e.g., “78% Reduction in Near Misses!” | Voiceover: “Our pilot program saw a staggering 78% reduction in reported near misses – a game-changer for site safety!”\n\nScene 4 (25-30s): Visual: Text overlay: “Level Up Your Hiring. Learn More!” with a link to a website. | Voiceover: “Don’t miss out on this HUGE opportunity! Visit [Website Address] to learn how computer vision is revolutionizing construction recruitment – now!”",
+  "title": "AI Sees the World - You Won't Believe It!",
+  "thumbnail_text": "MIND-BLOWING COMPUTER VISION",
+  "review": "",
+  "tools_used": [
+    "Trend Idea Generator",
+    "Hook Writer",
+    "Reel Script Generator",
+    "Title & Thumbnail Generator"
+  ]
+}
